@@ -344,18 +344,25 @@ body.walking20 #world:active{cursor:grabbing}
  const message=document.getElementById('message'),track=document.getElementById('progress23')
  let next=0,raw=new Uint8Array(size)
  const update=()=>{
+  if(!raw)return
   const done=loaded.reduce((x,y)=>x+y,0)
   track.value=done/size
   message.textContent='下载城市资源　'+(done/1048576).toFixed(1)+' / '+Math.ceil(size/1048576)+' MiB'
  }
+ const cache=await window.caches?.open('liuzhou-city-sandbox-v23').catch(()=>null)
  const worker=async()=>{
-  while(next<chunks.length){
+  while(raw&&next<chunks.length){
    const id=next++,[file,offset,n,hash]=chunks[id]
-   for(let t=0;t<4;t++){
+   for(let t=0;t<9;t++){
     try{
-     const res=await fetch(file+(t?'?retry='+t:''),{signal:AbortSignal.timeout(120000)})
+     const saved=t===0&&cache?await cache.match(file).catch(()=>null):null
+     const start=loaded[id]
+     const res=saved||await fetch(file,{headers:start?{Range:'bytes='+start+'-'}:{},cache:t?'reload':'default',signal:AbortSignal.timeout(120000)})
      if(!res.ok)throw Error('HTTP '+res.status)
-     const reader=res.body.getReader();loaded[id]=0
+     if(res.status===206){
+      if(!res.headers.get('Content-Range')?.startsWith('bytes '+start+'-'))throw Error('续传位置异常')
+     }else loaded[id]=0
+     const reader=res.body.getReader()
      for(;;){
       const {value,done}=await reader.read();if(done)break
       if(loaded[id]+value.length>n)throw Error('文件长度异常')
@@ -364,12 +371,18 @@ body.walking20 #world:active{cursor:grabbing}
      if(loaded[id]!==n)throw Error('下载中断')
      if(window.crypto?.subtle){
       const digest=await crypto.subtle.digest('SHA-256',raw.subarray(offset,offset+n))
-      if(Array.from(new Uint8Array(digest),b=>b.toString(16).padStart(2,'0')).join('')!==hash)throw Error('资源校验失败')
+      if(Array.from(new Uint8Array(digest),b=>b.toString(16).padStart(2,'0')).join('')!==hash){
+       loaded[id]=0
+       if(cache)await cache.delete(file).catch(()=>{})
+       throw Error('资源校验失败')
+      }
      }
+     if(cache&&!saved)await cache.put(file,new Response(raw.slice(offset,offset+n))).catch(()=>{})
      break
     }catch(err){
-     if(t===3)throw err
-     await new Promise(r=>setTimeout(r,700*2**t))
+     if(t===8)throw err
+     if(loaded[id]>=n)loaded[id]=0
+     await new Promise(r=>setTimeout(r,Math.min(6000,600*2**t)))
     }
    }
   }
@@ -397,6 +410,7 @@ body.walking20 #world:active{cursor:grabbing}
   window.packed23=binary
   run()
  }catch(e){
+  raw=null
   message.textContent='城市资源暂时无法载入　'+e.message
   const button=document.createElement('button');button.textContent='重新加载';button.onclick=()=>location.reload();message.after(button)
   console.error(e)
