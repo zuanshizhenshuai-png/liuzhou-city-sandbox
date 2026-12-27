@@ -1,6 +1,6 @@
 # 柳州城市沙盘 · V24
 
-[在五星街出发](https://zuanshizhenshuai-png.github.io/liuzhou-city-sandbox/)　·　[实机画册](https://zuanshizhenshuai-png.github.io/liuzhou-city-sandbox/gallery.html)　·　[城市纪行](https://zuanshizhenshuai-png.github.io/liuzhou-city-sandbox/?journal=1)　·　[资料来源与许可](https://zuanshizhenshuai-png.github.io/liuzhou-city-sandbox/credits.html)
+[在五星街出发](https://zuanshizhenshuai-png.github.io/liuzhou-city-sandbox/)　·　[实机画册](https://zuanshizhenshuai-png.github.io/liuzhou-city-sandbox/gallery.html)　·　[43 组版本对照](https://zuanshizhenshuai-png.github.io/liuzhou-city-sandbox/compare.html#rail)　·　[城市纪行](https://zuanshizhenshuai-png.github.io/liuzhou-city-sandbox/?journal=1)　·　[资料来源与许可](https://zuanshizhenshuai-png.github.io/liuzhou-city-sandbox/credits.html)
 
 ![柳江夜色](https://zuanshizhenshuai-png.github.io/liuzhou-city-sandbox/gallery/river.webp)
 
@@ -15,7 +15,7 @@
 
 ## 运行与数据
 
-建议使用支持 WebGL 2 的桌面浏览器。首次进入沙盘需要下载约 205 MiB 的分块资源，浏览器允许时可使用缓存。显存紧张可选[均衡画质](https://zuanshizhenshuai-png.github.io/liuzhou-city-sandbox/?preset=balanced)。只想浏览画面时可先打开[实机画册](https://zuanshizhenshuai-png.github.io/liuzhou-city-sandbox/gallery.html#bluepan)，按需加载截图。
+建议使用支持 WebGL 2 的桌面浏览器。首次进入沙盘需要下载约 205 MiB 的分块资源，浏览器允许时可使用缓存。显存紧张可选[均衡画质](https://zuanshizhenshuai-png.github.io/liuzhou-city-sandbox/?preset=balanced)。只想浏览画面时可先打开[实机画册](https://zuanshizhenshuai-png.github.io/liuzhou-city-sandbox/gallery.html#bluepan)，按需加载截图。点击画册中的版本对照，可拖动分界线查看同一机位的 V23 和 V24，也可以直接看[柳高](https://zuanshizhenshuai-png.github.io/liuzhou-city-sandbox/compare.html#gao)、[文庙](https://zuanshizhenshuai-png.github.io/liuzhou-city-sandbox/compare.html#dacheng)和[燎原路](https://zuanshizhenshuai-png.github.io/liuzhou-city-sandbox/compare.html#rail)。
 
 V24 新增 31 条步行路线。五星街沿街橱窗加入陈列架、商品和窗后照明。走近街区时可以看到 2,406 栋楼的阳台、栏杆、雨棚等细部。燎原路及校园等片区补植了 3,494 株树。树冠、花叶、藤蔓、灌木和草丛使用按株或按簇构建的包裹法线。
 
