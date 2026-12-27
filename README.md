@@ -4,7 +4,9 @@
 
 ![柳江夜色](https://zuanshizhenshuai-png.github.io/liuzhou-city-sandbox/gallery/river.webp)
 
-用 Ivory 沿柳江漫步，或者从 25 个地点、117 个视角中挑一处进入三维场景。可以从[文庙石阶](https://zuanshizhenshuai-png.github.io/liuzhou-city-sandbox/?scene=dacheng&ivory=1)走向大成殿，在[柳侯公园](https://zuanshizhenshuai-png.github.io/liuzhou-city-sandbox/?scene=pavilion)看湖心亭，或者到[马鞍山](https://zuanshizhenshuai-png.github.io/liuzhou-city-sandbox/?scene=topNight)俯瞰夜景。
+用 Ivory 沿柳江漫步，或者从 25 个地点、168 个视角中挑一处进入三维场景。可以从[文庙石阶](https://zuanshizhenshuai-png.github.io/liuzhou-city-sandbox/?scene=dacheng&ivory=1)走向大成殿，在[柳侯公园](https://zuanshizhenshuai-png.github.io/liuzhou-city-sandbox/?scene=pavilion)看湖心亭，或者到[马鞍山](https://zuanshizhenshuai-png.github.io/liuzhou-city-sandbox/?scene=topNight)俯瞰夜景。
+
+[工博馆桥梁展厅](https://zuanshizhenshuai-png.github.io/liuzhou-city-sandbox/gallery.html#case19)的 22 个桥模均可单独查看。在画册的地点列表中选择「桥梁展厅 · 22 座桥模」，可以从浮桥看到凤凰岭大桥。也可直接进入[白沙大桥展台](https://zuanshizhenshuai-png.github.io/liuzhou-city-sandbox/?scene=case19)、[白露大桥展台](https://zuanshizhenshuai-png.github.io/liuzhou-city-sandbox/?scene=case16)或[凤凰岭大桥展台](https://zuanshizhenshuai-png.github.io/liuzhou-city-sandbox/?scene=case21)。桥模按游戏中的观看距离缩放，部分工程细节有简化。
 
 [《柳江两岸》实机漫游](https://zuanshizhenshuai-png.github.io/liuzhou-city-sandbox/film.html)收录 22 段沙盘画面，时长约 79 秒。点播放后才载入影片，网页版为 720p，约 17.7 MiB。点镜头目录切换地点，也可以选择当前地点的三维视角或步行路线。
 
