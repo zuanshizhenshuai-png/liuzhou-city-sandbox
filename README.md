@@ -15,8 +15,10 @@
 
 ## 运行与数据
 
-建议使用支持 WebGL 2 的桌面浏览器。首次进入沙盘需要下载约 198 MiB 的分块资源，浏览器允许时可使用缓存。显存紧张可选[均衡画质](https://zuanshizhenshuai-png.github.io/liuzhou-city-sandbox/?preset=balanced)。只想浏览画面时可先打开[实机画册](https://zuanshizhenshuai-png.github.io/liuzhou-city-sandbox/gallery.html#bluepan)，按需加载截图。
+建议使用支持 WebGL 2 的桌面浏览器。首次进入沙盘需要下载约 205 MiB 的分块资源，浏览器允许时可使用缓存。显存紧张可选[均衡画质](https://zuanshizhenshuai-png.github.io/liuzhou-city-sandbox/?preset=balanced)。只想浏览画面时可先打开[实机画册](https://zuanshizhenshuai-png.github.io/liuzhou-city-sandbox/gallery.html#bluepan)，按需加载截图。
 
-V24 新增 31 条步行路线。树冠、花叶、藤蔓、灌木与草丛使用按株或按簇构建的包裹法线。建筑、步道和局部线路结合资料与照片推演，不能用于测绘、工程或导航。部分橱窗使用预渲染室内画面。
+V24 新增 31 条步行路线。五星街沿街橱窗加入陈列架、商品和窗后照明。走近街区时可以看到 2,406 栋楼的阳台、栏杆、雨棚等细部。燎原路及校园等片区补植了 3,494 株树。树冠、花叶、藤蔓、灌木和草丛使用按株或按簇构建的包裹法线。
+
+建筑背面、部分商铺、庭院、步道和局部线路结合资料与照片推演，不能用于测绘、工程或导航。橱窗内景供街边观看，不开放店内步行。
 
 此仓库为静态网页发布包。在当前目录运行 `python -m http.server 8080` 可进行本地预览。`manifest.json` 列出各分块的偏移量、长度、校验值及其中的资源。
