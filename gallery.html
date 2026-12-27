@@ -1,0 +1,110 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1,viewport-fit=cover"><link rel="icon" href="data:,"><title>柳江两岸 · 柳州实机画册</title>
+<style>
+:root{color-scheme:dark;--gold:#f3d197;--edge:#d6e3e32e;--paper:#f6f3eb;--quiet:#a2b6bc;--side:clamp(18px,4.3vw,88px)}
+*{box-sizing:border-box}html{background:#091820;color:var(--paper);font:15px/1.5 "Microsoft YaHei",system-ui,sans-serif}body,h1,p,figure{margin:0}button,select,a{font:inherit;color:inherit;cursor:pointer;-webkit-tap-highlight-color:transparent;text-decoration:none}button,select{background:none;border:none}button:focus-visible,select:focus-visible,a:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+body{max-width:2200px;margin:auto;padding:0 var(--side) env(safe-area-inset-bottom)}
+header,.filter,.jump,.links,footer,.brand,.time{display:flex;align-items:center}
+header,footer{justify-content:space-between;gap:12px}header{padding:22px 0 20px}.brand{gap:20px;letter-spacing:.18em;white-space:nowrap}.brand b{font:600 27px KaiTi,STKaiti,serif;letter-spacing:.24em}.brand span{padding-left:19px;border-left:1px solid #e6ece477;font-size:14px}
+.filter{gap:20px}select{font-size:14px;background:#112730;border-radius:5px;padding:10px 12px;max-width:45vw;border:1px solid var(--edge);outline-offset:1px}option{background:#112730}
+.time{gap:4px}.time button{padding:9px 14px;font-size:14px;border-radius:5px;white-space:nowrap}.time button[aria-pressed=true]{background:#e9d3a61a;color:var(--gold);box-shadow:inset 0 -2px 0 var(--gold)}.time button:disabled{opacity:.27;cursor:default}
+figure{position:relative;overflow:hidden;background:#061219;height:min(59.5svh,51.41vw);border-radius:4px;touch-action:pan-y pinch-zoom;isolation:isolate}
+figure:before{content:"";position:absolute;inset:-35px;background:var(--bg) center/cover;opacity:.42;filter:blur(22px);z-index:-1}
+#art{display:block;width:100%;height:100%;object-fit:contain;user-select:none;cursor:zoom-in}
+figure button{position:absolute;width:48px;height:48px;background:#091822a8;backdrop-filter:blur(10px);border:1px solid #fff4;border-radius:50%;font:300 27px/1 system-ui;display:grid;place-items:center;transition:background .2s}
+#left,#right{top:calc(50% - 24px)}#left{left:15px}#right{right:15px}#expand{right:16px;top:15px;width:38px;height:38px;font-size:20px}#number{position:absolute;bottom:16px;right:16px;background:#07161ec9;padding:6px 12px;font:13px/1.6 Consolas,monospace;border-radius:4px;letter-spacing:.08em}
+figure button:hover{background:#0c2738}button:disabled{cursor:default;opacity:.4}#oops{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);background:#091820;padding:16px;white-space:nowrap}#retry{position:static;width:auto;border-radius:6px;font:inherit;margin:12px auto 0;padding:2px 18px}
+section{display:grid;grid-template-columns:1fr auto;gap:20px;padding:20px 0;align-items:center}
+#where{color:var(--gold);font-size:13px;letter-spacing:.11em}h1{font:500 clamp(23px,2vw,35px)/1.42 STSong,SimSun,"Noto Serif CJK SC",serif;letter-spacing:.06em;margin:4px 0}#note{font-size:14px;color:#b5c4c9;line-height:1.7;max-width:60em}
+aside{text-align:right}.links{gap:12px}.links a{padding:12px 20px;border:1px solid #8ca3ac70;border-radius:5px;white-space:nowrap;font-size:15px}.links a:last-child{background:var(--gold);border-color:transparent;color:#12262b;font-weight:600}.links a:hover{box-shadow:inset 0 0 0 2px #fff9}aside small{display:block;margin-top:9px;color:var(--quiet);font-size:12px}
+#rail{display:flex;overflow-x:auto;overscroll-behavior-x:contain;gap:12px;scrollbar-width:thin;scrollbar-color:#53666e transparent;padding:3px 3px 8px;margin:0 -3px}
+#rail button{position:relative;flex:none;width:clamp(121px,10.5vw,176px);aspect-ratio:16/9;background:url("gallery/index.webp") 0 0/900% 1300% no-repeat;border-radius:3px;opacity:.66;border:0;padding:0}
+#rail button:hover,#rail button[aria-current=true]{opacity:1}#rail button[aria-current=true]{outline:2px solid var(--gold);outline-offset:2px}#rail span{position:absolute;bottom:0;left:0;width:100%;background:linear-gradient(transparent,#04151ef5);text-align:left;padding:17px 7px 5px;font-size:12px;color:white;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+footer{padding:9px 0 18px;font-size:12px;color:var(--quiet)}footer a{color:var(--gold)}.big figure,figure:fullscreen{position:fixed;inset:0;z-index:30;height:100dvh;width:100%;border-radius:0;background:#01070b}.big{overflow:hidden}.big #art{cursor:zoom-out}
+@media(max-width:930px){header{padding:18px 0}.brand{gap:10px}.brand span{padding-left:12px}.time button{padding:9px 10px}.filter{gap:12px}.links a{padding:11px 14px}section{padding:16px 0}}
+@media(max-width:760px){:root{--side:16px}header{flex-wrap:wrap;gap:12px}.brand b{font-size:23px}.brand span{font-size:13px}.filter{width:100%;justify-content:space-between;gap:6px}select{min-width:0;max-width:52%;font-size:13px;padding:9px 5px}.time{gap:1px}.time button{font-size:13px;padding:9px 7px}
+figure{margin:0 calc(-1 * var(--side));height:56.25vw;border-radius:0}#left,#right{width:38px;height:44px;top:calc(50% - 22px);border:0;border-radius:4px;background:#06172088}#left{left:3px}#right{right:3px}#expand{width:34px;height:34px;right:6px;top:6px}#number{bottom:5px;right:6px;font-size:11px;padding:3px 7px}
+section{display:block}aside{text-align:left;margin-top:12px}.links a{text-align:center;flex:1}.links{gap:8px}aside small{margin-top:6px}#where{font-size:12px}#note{font-size:13px}footer{font-size:11px;flex-wrap:wrap}.big figure,figure:fullscreen{margin:0}}
+@media(max-width:375px){.time button{padding:10px 5px;font-size:12px}select{font-size:12px;max-width:47%}.links a{font-size:14px;padding:11px 6px}}
+@media(orientation:landscape) and (max-height:530px){header{padding:9px 0;flex-wrap:nowrap}.filter{width:auto}figure{height:68svh}.brand span{display:none}}
+</style></head><body>
+<header><div class="brand"><b>柳州</b><span>城市纪行 · 实机画册</span></div><div class="filter"><select id="site" aria-label="按地点查看"><option value="">全部地点</option></select><nav class="time" aria-label="按时段查看"></nav></div></header>
+<main><figure><img id="art" alt="" draggable="false"><button id="left" aria-label="上一张">‹</button><button id="right" aria-label="下一张">›</button><button id="expand" aria-label="放大画面">⛶</button><span id="number"></span><div id="oops" hidden>这张图片暂时没有载入<button id="retry">重新载入</button></div></figure>
+<section><div aria-live="polite"><p id="where"></p><h1></h1><p id="note"></p></div><aside><div class="links"><a id="view">打开三维视角</a><a id="walk">用 Ivory 步行 ↗</a></div><small>进入三维沙盘　·　首次约 198 MiB</small></aside></section>
+<nav id="rail" aria-label="实机截图"></nav></main><footer><span>V24　·　25 个地点　/　117 张实机截图</span><a href="./?journal=1">打开城市纪行目录　↗</a></footer>
+<script>
+'use strict'
+const views=[["star","star",2,"我爱柳州 · 弧屏"],["hello","star",1,"雨后广场 · HELLO 柳州"],["ribbon","star",2,"粉蓝色灯幕"],["monument","star",1,"五星雕塑和东都转角"],["window","star",2,"圆楼下的五彩橱窗"],["arcade","star",2,"从书店走向五星街口"],["sidewalk","star",2,"树荫与灯下的街巷"],["top","ma",1,"山顶眺望柳江半岛"],["topNight","ma",2,"万家灯火"],["ma","ma",0,"马鞍山北坡与山脊"],["ridge","ma",0,"栈道、山亭与崖口"],["summit","ma",0,"石径行走"],["wen","wen",0,"沿江望文庙"],["gate","wen",0,"石坊与泮桥"],["dacheng","wen",0,"大成殿与御路"],["tile","wen",1,"重檐与脊饰"],["inside","wen",0,"万世师表"],["ta","wen",1,"塔影长廊"],["redcourt","wen",2,"朱柱灯影"],["liugate","liu",0,"柳侯公园南门"],["shrine","liu",0,"柳侯祠门庭"],["hall","liu",1,"祠院碑廊"],["bamboo","liu",0,"竹下曲径"],["pavilion","liu",0,"碧瓦水心亭"],["liu","liu",0,"湖心回望柳侯公园"],["wheel","liu",1,"林中摩天轮"],["boathouse","liu",0,"湖畔灰瓦和游船"],["scarlet","wh",2,"文惠桥 · 拱肋流光"],["ruby","wh",0,"文惠桥与蟠龙山"],["bluepan","pan",2,"蓝绿光带与双塔"],["nightfalls","pan",2,"紫红山影"],["pan","pan",2,"双塔与瀑布群"],["fall","pan",2,"江上看水帘"],["panDay","pan",0,"蟠龙山岸线"],["pool","pan",0,"山后湖景"],["bridge","pan",2,"文惠桥与双塔"],["harbor","harbor",0,"折面双塔与柳江大桥"],["shows","harbor",2,"柳江音乐喷泉"],["fountain","harbor",2,"水幕与影城"],["cityglow","harbor",2,"柳江夜色 · 楼宇灯幕"],["rain","harbor",2,"桥头晚灯"],["light","harbor",2,"柳江弯道夜景"],["river","lj",2,"柳江大桥两岸夜景"],["gold","lj",0,"柳江大桥与金色双塔"],["straight","lj",0,"桥头与两岸的路网"],["cars","lj",2,"桥上灯火"],["dw","dw",0,"地王与西侧塔群"],["dwnight","dw",2,"地王楼体灯幕"],["dwglass","dw",1,"塔冠和玻璃分缝"],["dwentry","dw",0,"地王门廊"],["polyentry","poly",0,"塔下门厅"],["poly","poly",0,"保利塔与大江郡"],["polylight","poly",2,"我爱柳州 · 保利灯屏"],["polybank","poly",1,"滨江群楼与裙楼屋顶"],["residence","poly",0,"住宅阳台、栏杆与花园"],["quay","quay",0,"花堤与步道"],["blooms","quay",0,"花带和柳江"],["junk","quay",0,"江上的小艇"],["tourboat","quay",2,"游船窗光"],["docks","quay",1,"码头泊位"],["ex1","gong",0,"铁路大桥 · 展台"],["ex7","gong",0,"文惠桥 · 展台"],["ex14","gong",0,"阳和大桥 · 展台"],["ex18","gong",0,"广雅大桥 · 展台"],["ex19","gong",0,"白沙大桥 · 展台"],["ex21","gong",0,"凤凰岭大桥 · 展台"],["bridges","gong",0,"工博馆桥梁展廊"],["gong","gong",0,"工博馆红砖招牌与老厂房"],["train","gong",0,"陈列的蒸汽机车"],["diesel","gong",0,"机车的黄色腰线"],["qi","qi",0,"奇石馆层叠外壳"],["qientry","qi",0,"曲面入口与金色馆名"],["qigrid","qi",1,"错缝石格栅"],["stationrail","rail",0,"双坡雨棚和未封闭站厅"],["pierdetail","rail",0,"临时支架和墩柱"],["rail","rail",0,"未架梁的独柱段"],["curve","rail",0,"连续双梁与横撑"],["railnorth","rail",1,"北段曲线和站棚"],["trackend","rail",0,"中断的梁段"],["gaogate","gao",0,"朝向校门的街景"],["gaolamp","gao",2,"夜间校名石墙"],["circle","gao",0,"柳高圆环与放射铺装"],["courtgao","gao",0,"环廊内庭"],["gao","gao",0,"弧形教学组团与操场"],["track","gao",1,"跑道与彩色看台"],["lake","gao",0,"湖心亭与折桥"],["corridor","gao",0,"白框外廊与楼梯"],["jx","jx",0,"白色连廊、双球场和红顶"],["jxred","jx",0,"尖顶、舷窗与玻璃礼堂"],["jxdome","jx",0,"转角圆顶与开放楼廊"],["wanda","wanda",0,"万达波纹入口"],["orange","wanda",2,"橙子与拱廊"],["wandanight","wanda",2,"紫红灯带与雨棚"],["wandatower","wanda",0,"万达塔楼"],["department","center",0,"百货转角 · 顶层圆厅"],["departmentlane","center",1,"店招与遮阳挑檐"],["depttop","center",2,"夜间环形光带"],["corner","center",0,"折角玻璃与潮玩街区"],["mallglow","center",2,"商街的楼层灯标"],["green","center",0,"绿玻璃塔冠与远山"],["station","station",1,"柳州站 · 站前蓝调"],["hub","station",0,"站房的折线屋面"],["railgates","station",2,"进站口的灯"],["shi","shi",0,"市民广场的水景中轴"],["jet","shi",1,"环形水花与树阵"],["mixctop","mall",1,"弧形冠部与塔楼灯槽"],["mall","mall",0,"万象城正门与橱窗"],["mixc","mall",0,"华润塔楼的圆弧轮廓"],["tea","mall",1,"挑檐下的茶铺"],["rt","rt",0,"超市弧形门头和电动车场"],["scoots","rt",0,"停车线里的后视镜和头盔"],["market","rt",1,"大润发沿街店招"],["red","hg",0,"红光大桥 · 双塔悬索"],["arch","gy",0,"广雅大桥 · 白拱"],["beam","gy",0,"桥拱与吊杆"],["showarch","gy",2,"广雅桥灯"],["white","bs",0,"白沙大桥 · 斜塔与扇索"]],groups={"star": ["五星街 · 雨后的步行街", "从弧形屏幕往书店方向看，湿石板上留着灯牌的倒影。三段动画会随时间轮换。"], "ma": ["马鞍山 · 双峰栈道", "沿山脊走向望江平台，从两个高度看柳江绕城。山径和台阶按照片推演。"], "wen": ["文庙 · 礼序中轴", "过石坊、泮桥和棂星门，沿石阶看大成殿的朱柱、斗拱与重檐。"], "liu": ["柳侯公园 · 柳侯祠", "南门通向祠院和竹林。湖边另有水心亭、游船和林间摩天轮。"], "wh": ["文惠桥 · 桥灯", "沿红色拱肋看向江岸，拱灯一端连着远处的山瀑。"], "pan": ["蟠龙山 · 瀑布灯影", "夜间瀑布在青绿、紫红与金色之间渐变。双塔后方还有一片湖。"], "harbor": ["风情港 · 双塔与灯幕", "沿江面看双塔灯带与音乐喷泉。水幕只表现视觉节奏。"], "lj": ["柳江大桥 · 桥灯", "沿直桥两侧看暖色灯柱，向北岸望去是风情港。"], "dw": ["地王 · 城市天际线", "抬头看玻璃幕墙的竖向分缝，夜色里能看到塔冠灯幕。"], "poly": ["保利国际中心 · 大江郡", "从临江的楼群走向塔下门厅，留意住宅阳台和塔身的字灯。"], "quay": ["滨江花廊 · 柳江游船", "沿花堤走到浮码头，看游船窗光落在江面上。"], "gong": ["工业博物馆 · 机车与桥梁", "锯齿形厂房前停着两代机车。展廊里按照片重建了桥梁模型。"], "qi": ["奇石馆 · 叠岩与水院", "水院上方的石色格栅沿曲面逐层错开。绕到侧面可看出层次。"], "rail": ["燎原路 · 停建轨道", "沿燎原路截取一段停建轨道，包含未架梁桥墩、横撑与临时支架。线路为示意。"], "gao": ["柳高 · 高新校区", "从校名石墙到环形庭院，依次看外廊、运动场和湖边折桥。"], "jx": ["景行小学 · 河东校区", "红顶、舷窗与圆形转角围合出两片球场，白色连廊贯穿楼间。"], "wanda": ["城中万达 · 波纹入口", "从入口的波纹立面走到橙色装置旁，入夜再看弧形檐下的灯。"], "center": ["老城 · 百货与街角", "沿街角观察百货楼的圆厅、挑檐与转折的玻璃立面。店铺位置含推演。"], "station": ["柳州站 · 站前广场", "站房折面屋顶下是一排进站口，傍晚可以看到檐下的灯。"], "shi": ["市民广场 · 中轴水景", "沿长池看中轴上的水花和树阵，走到池边可以看清喷泉的层次。"], "mall": ["万象城 · 玻璃门厅", "从门厅的玻璃橱窗向上看，塔楼的竖线一直延伸到弧形塔冠。"], "rt": ["柳北 · 大润发与街边车场", "穿过一排排电动车，留意车把上的后视镜、头盔与车位线。"], "hg": ["红光大桥 · 桥灯", "从江面看双塔和悬索的轮廓，远处是老城天际线。"], "gy": ["广雅大桥 · 桥灯", "在桥边看白色拱肋与吊杆，再到江面看灯带。"], "bs": ["白沙大桥 · 桥灯", "沿江望向斜塔，展开的拉索形成扇面。"]},modes=['日景','暮色','夜景'],go="./"
+const $=s=>document.querySelector(s),site=$('#site'),rail=$('#rail'),pic=$('#art'),frame=$('figure'),clock=$('.time')
+let chosen,items=views,period=-1
+for(const [id,[title]] of Object.entries(groups))site.add(new Option(title,id))
+for(const [i,t] of ['全部',...modes].entries()){
+ const b=document.createElement('button')
+ b.textContent=t;b.dataset.mode=i-1;b.onclick=()=>{period=i-1;build()}
+ clock.append(b)
+}
+function build(target){
+ const selected=views.filter(v=>!site.value||v[1]===site.value)
+ if(!selected.some(v=>v[2]===period))period=-1
+ for(const b of clock.children){
+  const t=+b.dataset.mode
+  b.disabled=t>=0&&!selected.some(v=>v[2]===t)
+  b.setAttribute('aria-pressed',t===period)
+ }
+ items=selected.filter(v=>period<0||v[2]===period)
+ rail.replaceChildren()
+ for(const item of items){
+  const i=views.indexOf(item),b=document.createElement('button'),s=document.createElement('span')
+  b.style.backgroundPosition=(i%9*12.5)+'% '+(Math.floor(i/9)*100/12)+'%'
+  b.title=groups[item[1]][0]+' · '+item[3];b.dataset.id=item[0]
+  s.textContent=item[3];b.append(s);b.onclick=()=>pick(item);rail.append(b)
+ }
+ pick(target||items.find(v=>v===chosen)||items[0])
+}
+function pick(v){
+ chosen=v
+ const [id,key,t,label]=v,[name,note]=groups[key],i=items.indexOf(v)
+ $('#where').textContent=name+'　/　'+modes[t]
+ $('h1').textContent=label;$('#note').textContent=note
+ document.title=label+' · 柳州实机画册'
+ const num=n=>String(n).padStart(2,'0')
+ $('#number').textContent=num(i+1)+' / '+num(items.length)
+ $('#left').disabled=$('#right').disabled=items.length<2
+ $('#view').href=go+'?scene='+id;$('#walk').href=go+'?scene='+id+'&ivory=1'
+ for(const b of rail.children)b.setAttribute('aria-current',b.dataset.id===id)
+ const active=rail.children[i]
+ rail.scrollLeft=active.offsetLeft-rail.offsetLeft-(rail.clientWidth-active.offsetWidth)/2
+ $('#oops').hidden=true;pic.alt=label+' · '+modes[t];pic.src='gallery/'+id+'.webp'
+ if(location.hash!=='#'+id)try{history.replaceState(null,'','#'+id)}catch{}
+}
+pic.onload=()=>{frame.style.setProperty('--bg','url("'+pic.getAttribute('src')+'")');$('#oops').hidden=true}
+pic.onerror=()=>{$('#oops').hidden=false}
+$('#retry').onclick=()=>{pic.src=pic.src.split('?')[0]+'?retry='+Date.now()}
+function shift(dir){pick(items[(items.indexOf(chosen)+dir+items.length)%items.length])}
+function zoom(){
+ const full=document.body.classList.toggle('big')
+ $('#expand').textContent=full?'×':'⛶'
+ $('#expand').setAttribute('aria-label',full?'收起画面':'放大画面')
+ $('header').inert=$('section').inert=rail.inert=$('footer').inert=full
+ if(full)$('#expand').focus({preventScroll:true})
+}
+$('#left').onclick=()=>shift(-1);$('#right').onclick=()=>shift(1)
+$('#expand').onclick=zoom
+let start=null,dragged=false
+pic.onpointerdown=e=>{dragged=false;start=[e.clientX,e.clientY];pic.setPointerCapture(e.pointerId)}
+pic.onpointercancel=()=>{start=null}
+pic.onpointerup=e=>{
+ if(!start)return
+ const dx=e.clientX-start[0],dy=e.clientY-start[1];start=null
+ dragged=Math.hypot(dx,dy)>10
+ if(Math.abs(dx)>45&&Math.abs(dx)>1.4*Math.abs(dy))shift(dx<0?1:-1)
+}
+pic.onclick=()=>{if(!dragged)zoom()}
+site.onchange=()=>build()
+addEventListener('keydown',e=>{
+ if(e.ctrlKey||e.metaKey||e.altKey||e.target===site)return
+ if(e.key==='Escape'&&document.body.classList.contains('big'))zoom()
+ if(e.key==='ArrowRight'||e.key==='ArrowLeft'){e.preventDefault();shift(e.key==='ArrowRight'?1:-1)}
+})
+function fromLink(){site.value='';period=-1;build(views.find(v=>v[0]===location.hash.slice(1))||views[0])}
+addEventListener('hashchange',fromLink);fromLink()
+</script></body></html>
