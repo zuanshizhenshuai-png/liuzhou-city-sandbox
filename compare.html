@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>同一座城 · V23 与 V24 | 柳州城市沙盘</title><link rel="icon" href="data:,">
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>同一座城 · V23 与 V25 | 柳州城市沙盘</title><link rel="icon" href="data:,">
 <style>
 :root{color-scheme:dark;--gold:#f5d59b;--stone:#efede5;--dim:#adbfc3;--edge:#cde3ed32;--ocean:#0b1a23}
 *{box-sizing:border-box}body{margin:0;background:var(--ocean);color:var(--stone);font:15px/1.6 "Microsoft YaHei",system-ui,sans-serif}main{width:min(calc(100vw - 7vw), max(795px, (100dvh - 262px)*16/9),1680px);margin:auto;padding:0 0 24px}
@@ -16,11 +16,11 @@ header,.bar,.bottom,.row{display:flex;align-items:center;gap:14px}header,.bar,.b
 </style></head>
 <body><main><header><div class="row"><a href="./gallery.html">柳江两岸</a><span class="tiny">同机位对照 · 43 组</span></div><a id="album" href="gallery.html">浏览实机画册 ↗</a></header>
 <div class="bar"><div aria-live="polite"><h1 id="title"></h1><div class="subtitle"><span id="location"></span><span id="time"></span></div></div><div class="row"><span id="num"></span><button id="prev" aria-label="上一处" title="上一处">←</button><select id="pick" aria-label="选择机位"></select><button id="next" aria-label="下一处" title="下一处">→</button></div></div>
-<figure id="frame" aria-label="拖动分隔线比较两个版本的相同视角"><img id="new" alt="V24 实机截图" draggable="false"><img id="old" alt="V23 实机截图" draggable="false"><span class="tag" id="left">V23</span><span class="tag b" id="right">V24</span><div id="line"></div><input id="range" type="range" min="0" max="100" value="50" step="1" aria-label="左侧 V23 画面占比"></figure>
-<div class="bottom"><div class="row"><button data-val="100">仅 V23</button><button data-val="50">左右对照</button><button data-val="0">仅 V24</button></div><a id="go" href="./">进入此处 3D 场景　↗</a></div>
+<figure id="frame" aria-label="拖动分隔线比较两个版本的相同视角"><img id="new" alt="V25 实机截图" draggable="false"><img id="old" alt="V23 实机截图" draggable="false"><span class="tag" id="left">V23</span><span class="tag b" id="right">V25</span><div id="line"></div><input id="range" type="range" min="0" max="100" value="50" step="1" aria-label="左侧 V23 画面占比"></figure>
+<div class="bottom"><div class="row"><button data-val="100">仅 V23</button><button data-val="50">左右对照</button><button data-val="0">仅 V25</button></div><a id="go" href="./">进入此处 3D 场景　↗</a></div>
 <div id="error" role="status"></div><p class="hint">拖动画面调整分界，或按左右键微调。按 PageUp、PageDown 切换地点。两版使用相同的相机位置、注视点、时段及动画时间。V23 中部分地点仍是基础楼块或空地。</p>
 </main><script>
-const rows=[["topNight","马鞍山 · 双峰栈道","万家灯火","夜景"],["ma","马鞍山 · 双峰栈道","马鞍山北坡与山脊","日景"],["ridge","马鞍山 · 双峰栈道","栈道、山亭与崖口","日景"],["liu","柳侯公园 · 柳侯祠","湖心回望柳侯公园","日景"],["pavilion","柳侯公园 · 柳侯祠","碧瓦水心亭","日景"],["shrine","柳侯公园 · 柳侯祠","柳侯祠门庭","日景"],["hall","柳侯公园 · 柳侯祠","祠院碑廊","暮色"],["dw","地王 · 城市天际线","地王与西侧塔群","日景"],["dwnight","地王 · 城市天际线","地王楼体灯幕","夜景"],["rail","燎原路 · 停建轨道","未架梁的独柱段","日景"],["stationrail","燎原路 · 停建轨道","双坡雨棚和未封闭站厅","日景"],["gao","柳高 · 高新校区","弧形教学组团与操场","日景"],["circle","柳高 · 高新校区","柳高圆环与放射铺装","日景"],["jx","景行小学 · 河东校区","白色连廊、双球场和红顶","日景"],["wanda","城中万达 · 波纹入口","万达波纹入口","日景"],["wandanight","城中万达 · 波纹入口","紫红灯带与雨棚","夜景"],["poly","保利国际中心 · 大江郡","保利塔与大江郡","日景"],["polylight","保利国际中心 · 大江郡","我爱柳州 · 保利灯屏","夜景"],["bluepan","蟠龙山 · 瀑布灯影","蓝绿光带与双塔","夜景"],["panDay","蟠龙山 · 瀑布灯影","蟠龙山岸线","日景"],["river","柳江大桥 · 桥灯","柳江大桥两岸夜景","夜景"],["cityglow","风情港 · 双塔与灯幕","柳江夜色 · 楼宇灯幕","夜景"],["scarlet","文惠桥 · 桥灯","文惠桥 · 拱肋流光","夜景"],["arch","广雅大桥 · 桥灯","广雅大桥 · 白拱","日景"],["white","白沙大桥 · 桥灯","白沙大桥 · 斜塔与扇索","日景"],["red","红光大桥 · 桥灯","红光大桥 · 双塔悬索","日景"],["star","五星街 · 雨后的步行街","我爱柳州 · 弧屏","夜景"],["window","五星街 · 雨后的步行街","圆楼下的五彩橱窗","夜景"],["train","工业博物馆 · 机车与桥梁","陈列的蒸汽机车","日景"],["bridges","工业博物馆 · 机车与桥梁","工博馆桥梁展廊","日景"],["qi","奇石馆 · 叠岩与水院","奇石馆层叠外壳","日景"],["wen","文庙 · 礼序中轴","沿江望文庙","日景"],["dacheng","文庙 · 礼序中轴","大成殿与御路","日景"],["redcourt","文庙 · 礼序中轴","朱柱灯影","夜景"],["station","柳州站 · 站前广场","柳州站 · 站前蓝调","暮色"],["hub","柳州站 · 站前广场","站房的折线屋面","日景"],["rt","柳北 · 大润发与街边车场","超市弧形门头和电动车场","日景"],["scoots","柳北 · 大润发与街边车场","停车线里的后视镜和头盔","日景"],["mall","万象城 · 玻璃门厅","万象城正门与橱窗","日景"],["shi","市民广场 · 中轴水景","市民广场的水景中轴","日景"],["department","老城 · 百货与街角","百货转角 · 顶层圆厅","日景"],["quay","滨江花廊 · 柳江游船","花堤与步道","日景"],["tourboat","滨江花廊 · 柳江游船","游船窗光","夜景"]],$=id=>document.getElementById(id),select=$('pick'),range=$('range'),frame=$('frame')
+const rows=[["topNight","马鞍山 · 双峰栈道","万家灯火","夜景"],["ma","马鞍山 · 双峰栈道","马鞍山北坡与山脊","日景"],["ridge","马鞍山 · 双峰栈道","栈道、山亭与崖口","日景"],["liu","柳侯公园 · 柳侯祠","湖心回望柳侯公园","日景"],["pavilion","柳侯公园 · 柳侯祠","碧瓦水心亭","日景"],["shrine","柳侯公园 · 柳侯祠","柳侯祠门庭","日景"],["hall","柳侯公园 · 柳侯祠","祠院碑廊","暮色"],["dw","地王 · 城市天际线","地王与西侧塔群","日景"],["dwnight","地王 · 城市天际线","地王楼体灯幕","夜景"],["rail","燎原路 · 停建轨道","未架梁的独柱段","日景"],["stationrail","燎原路 · 停建轨道","双坡雨棚和未封闭站厅","日景"],["gao","柳高 · 高新校区","弧形教学组团与操场","日景"],["circle","柳高 · 高新校区","柳高圆环与放射铺装","日景"],["jx","景行小学 · 河东校区","白色连廊、双球场和红顶","日景"],["wanda","城中万达 · 波纹入口","万达波纹入口","日景"],["wandanight","城中万达 · 波纹入口","紫红灯带与雨棚","夜景"],["poly","保利国际中心 · 大江郡","保利塔与大江郡","日景"],["polylight","保利国际中心 · 大江郡","我爱柳州 · 保利灯屏","夜景"],["bluepan","蟠龙山 · 瀑布灯影","蓝绿光带与双塔","夜景"],["panDay","蟠龙山 · 瀑布灯影","蟠龙山岸线","日景"],["river","柳江大桥 · 桥灯","柳江大桥两岸夜景","夜景"],["cityglow","风情港 · 双塔与灯幕","柳江夜色 · 楼宇灯幕","夜景"],["scarlet","文惠桥 · 桥灯","文惠桥 · 拱肋流光","夜景"],["arch","广雅大桥 · 桥灯","广雅大桥 · 白拱","日景"],["white","白沙大桥 · 柳州之门","白沙大桥 · 斜塔与扇索","日景"],["red","红光大桥 · 桥灯","红光大桥 · 双塔悬索","日景"],["star","五星街 · 雨后的步行街","我爱柳州 · 弧屏","夜景"],["window","五星街 · 雨后的步行街","圆楼下的五彩橱窗","夜景"],["train","工业博物馆 · 机车与桥梁","陈列的蒸汽机车","日景"],["bridges","工业博物馆 · 机车与桥梁","工博馆桥梁展廊","日景"],["qi","奇石馆 · 叠岩与水院","奇石馆层叠外壳","日景"],["wen","文庙 · 礼序中轴","沿江望文庙","日景"],["dacheng","文庙 · 礼序中轴","大成殿与御路","日景"],["redcourt","文庙 · 礼序中轴","朱柱灯影","夜景"],["station","柳州站 · 站前广场","柳州站 · 站前蓝调","暮色"],["hub","柳州站 · 站前广场","站房的折线屋面","日景"],["rt","柳北 · 大润发与街边车场","超市弧形门头和电动车场","日景"],["scoots","柳北 · 大润发与街边车场","停车线里的后视镜和头盔","日景"],["mall","万象城 · 玻璃门厅","万象城正门与橱窗","日景"],["shi","市民广场 · 中轴水景","市民广场的水景中轴","日景"],["department","老城 · 百货与街角","百货转角 · 顶层圆厅","日景"],["quay","滨江花廊 · 柳江游船","花堤与步道","日景"],["tourboat","滨江花廊 · 柳江游船","游船窗光","夜景"]],$=id=>document.getElementById(id),select=$('pick'),range=$('range'),frame=$('frame')
 let pos=0,drag=null,seq=0
 const compact=matchMedia('(max-height:535px) and (min-width:510px)')
 function links(){
@@ -35,7 +35,7 @@ function split(x){
  range.value=Math.round(Math.min(100,Math.max(0,x)))
  const n=Number(range.value)
  frame.style.setProperty('--x',n+'%')
- range.setAttribute('aria-valuetext','V23 占 '+n+'%，V24 占 '+(100-n)+'%')
+ range.setAttribute('aria-valuetext','V23 占 '+n+'%，V25 占 '+(100-n)+'%')
  $('left').style.display=n<12?'none':'block'
  $('right').style.display=n>88?'none':'block'
  $('line').style.display=n===0||n===100?'none':'block'
@@ -56,7 +56,7 @@ async function load(i,retry=false){
  try{
   const imgs=await Promise.all(['gallery/','before/'].map(async path=>{const im=new Image();im.src=path+id+'.webp'+(retry?'?retry='+Date.now():'');await im.decode();return im}))
   if(v!==seq)return
-  for(let j=0;j<2;j++){const im=imgs[j];const el=j?'old':'new';im.id=el;im.alt=(j?'V23':'V24')+' · '+title;im.draggable=false;$(el).replaceWith(im)}
+  for(let j=0;j<2;j++){const im=imgs[j];const el=j?'old':'new';im.id=el;im.alt=(j?'V23':'V25')+' · '+title;im.draggable=false;$(el).replaceWith(im)}
  }catch(e){if(v===seq){
    frame.classList.add('failed');$('error').textContent='图片未能载入，请检查网络连接。'
    const b=document.createElement('button');b.id='retry';b.textContent='重新载入';b.onclick=()=>load(pos,true);$('error').append(b)
